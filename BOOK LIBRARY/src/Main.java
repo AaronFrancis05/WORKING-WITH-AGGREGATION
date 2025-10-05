@@ -8,6 +8,11 @@ public class Main {
 
         System.out.println("Books in the Libray.");
         book1.displayBookDetails();
+        System.out.println("");
         book2.displayBookDetails();
+
+        System.out.println("\nAuthor existing oustide the Book container");
+        System.out.println(auth1.getName());
+        System.out.println(auth2.getEmail());
     }
 }
